@@ -19,7 +19,17 @@ If a directive argument is provided, the argument will be the class to be toggle
 - **z-attr**
 Updates the element’s given attribute (indicated by the argument).
 
-**Example:**
+`Example:`
 ```html
 <img v-attr="width:w, height:h" />
 ```
+
+- **z-on**
+
+Attaches an event listener to the element. 
+
+- **z-model**
+
+> This directive can only be used on <input>, <select> or <textarea> elements.
+
+Create a two-way binding on a form input element. Data is synced on every input event by default. 

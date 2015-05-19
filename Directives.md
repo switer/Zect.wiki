@@ -1,8 +1,8 @@
-- **z-show**
+### z-show
 
 Set the element’s display to none or its original value, depending on the truthy-ness of the binding’s value.
 
-- **z-class**
+### z-class
 
 If no argument is provided, it will add the binding’s value to the element’s classList, and update the class as the value changes.
 
@@ -16,7 +16,7 @@ If a directive argument is provided, the argument will be the class to be toggle
 }"></span>
 ```
 
-- **z-attr**
+### z-attr
 Updates the element’s given attribute (indicated by the argument).
 
 `Example:`
@@ -24,11 +24,11 @@ Updates the element’s given attribute (indicated by the argument).
 <img v-attr="width:w, height:h" />
 ```
 
-- **z-on**
+### z-on
 
 Attaches an event listener to the element. 
 
-- **z-model**
+### z-model
 
 > This directive can only be used on <input>, <select> or <textarea> elements.
 

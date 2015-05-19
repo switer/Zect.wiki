@@ -33,3 +33,21 @@ Attaches an event listener to the element.
 > This directive can only be used on <input>, <select> or <textarea> elements.
 
 Create a two-way binding on a form input element. Data is synced on every input event by default. 
+
+### z-style
+Apply inline CSS styles to the element.
+
+```html
+<div z-style="{
+    fontSize: '12px';
+    color: '#333';
+}"></div>
+```
+
+### z-component
+Compile this element as a child ViewModel with a registered component constructor. 
+
+```html
+<div z-component="c-header"></div>
+```
+

@@ -1,1 +1,0 @@
-Set the element’s display to none or its original value, depending on the truthy-ness of the binding’s value.

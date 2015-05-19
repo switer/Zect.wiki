@@ -1,0 +1,25 @@
+- **z-show**
+
+Set the element’s display to none or its original value, depending on the truthy-ness of the binding’s value.
+
+- **z-class**
+
+If no argument is provided, it will add the binding’s value to the element’s classList, and update the class as the value changes.
+
+If a directive argument is provided, the argument will be the class to be toggled depending on the binding value’s truthy-ness. Combined with multiple clauses this can be pretty useful:
+
+```html
+<span v-class="{
+  red    : hasError;
+  bold   : isImportant;
+  hidden : isHidden;
+}"></span>
+```
+
+- **z-attr**
+Updates the element’s given attribute (indicated by the argument).
+
+**Example:**
+```html
+<img v-attr="width:w, height:h" />
+```

@@ -17,7 +17,7 @@ Where insert sub-elements into parent DOM Tree or remove.
     <z-repeat="users">
         <li>
 	    {{name}} {{email}}
-	</li>
+        </li>
     </z-repeat>
 </ul>
 ```

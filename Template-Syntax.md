@@ -23,6 +23,7 @@ Repeat a template element based on an `Array` on the viewModel.
 </ul>
 ```
 ### template
+`z-template` as an element holder of the viewModel. Zect will copy all attributes from `z-template` element (include `class` and `id`) to instance's $el.
 
 ### {expression}
 Binding data to text-content at that position. The text result of the express will be escaped.

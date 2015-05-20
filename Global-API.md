@@ -6,9 +6,29 @@ var vm = new Zect({ /* options */ })
 When you instantiate a Zect instance, you need to pass in an option object which can include information about the DOM element, data object, mixin methods, lifecycle callbacks and more. See the full list of [Instantiation Options](https://github.com/switer/Zect/wiki/Instance-Options).
 
 ### Zect.extend()
+Create a “subclass” of the base Zect constructor. All instantiation options can be used here. The special cases to note here are `el` and `data`, which must be functions in this case.
 
-### Zect.component()
+**Example**
+```js
+var Profile = Zect.extend({
+  el: document.createElement('p'),
+  template: '{{firstName}} {{lastName}} aka {{alias}}'
+})
+var profile = new Profile({
+  data: {
+    firstName : 'Walter',
+    lastName  : 'White',
+    alias     : 'Heisenberg'
+  }  
+})
+profile.$appendTo('body')
+```
+
+### Zect.component(id, [definition])
+Register or retrieve a global component. For more details see Component System.
 
 ### Zect.namespace(namespace)
+Change directive and template-element prefix with custom namespace.
 
-### Zect.directive(id, definition)
+### Zect.directive(id, [definition])
+Register or retrieve a global custom directive.

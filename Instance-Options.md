@@ -1,40 +1,52 @@
 ### el
 - Type: `String | HTMLElement`
+
 Provide the Zect instance with an existing DOM element. It can be a CSS selector string, an actual HTMLElement, or a function that returns an HTMLElement. The resolved element will be accessible as vm.$el.
 
 ### data
 - Type: `Object | Function`
-The data object for the Vue instance. It can be accessed as vm.$data:
+
+The data object for the Zect instance. It can be accessed as vm.$data:
 ```js
 var data = { a: 1 }
-var vm = new Zwct({
+var vm = new Zect({
   data: data
 })
 vm.$data.a === 1 // -> true
 ```
 
 ### mixins
+- Type: `Object`
+
 Merge properties and function from given object to current viewModel's options.
 
 ### methods
-Methods to be mixed into the Zect instance. You can access these methods directly on the VM instance, or use them in directive expressions. All methods will have their this context automatically bound to the Vue instance.
+- Type: `Object`
+
+Methods to be mixed into the Zect instance. You can access these methods directly on the VM instance, or use them in directive expressions. All methods will have their this context automatically bound to the Zect instance.
 
 ### template
 - Type: `Object`
+
 A string template to be inserted into vm.$el
 
 ### computed
 - Type: `Object`
-Computed properties to be mixed into the Vue instance. All getters and setters have their this context automatically bound to the Vue instance. For more detail see [Computed Properties](https://github.com/switer/Zect#computed-properties)
+
+Computed properties to be mixed into the Zect instance. All getters and setters have their this context automatically bound to the Zect instance. For more detail see [Computed Properties](https://github.com/switer/Zect#computed-properties)
 
 ### directives
 - Type: `Object`
+
 Define directives that only be used in current viewMode. About `directive` for more detailt see [Custom Directive](https://github.com/switer/Zect#custom-directive)
 
 ### components
+- Type: `Object`
 Define componens that only be used in current viewMode. About `component` for more detailt see [Reusable Component](https://github.com/switer/Zect#reusable-component)
 
 ### created
+- Type: `Function`
+
 Called synchronously after the instance is created. At this stage, the instance has finished processing the options which means the following have been set up: data observation, computed properties, methods, watch/event callbacks. However, DOM compilation has not been started, and the $el property will not be available yet.
 
 ### ready

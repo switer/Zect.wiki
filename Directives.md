@@ -19,7 +19,7 @@ If a directive argument is provided, the argument will be the class to be toggle
 ### z-attr
 Updates the element’s given attribute (indicated by the argument).
 
-`Example:`
+**Example**
 ```html
 <img v-attr="width:w, height:h" />
 ```

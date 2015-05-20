@@ -28,7 +28,16 @@ profile.$appendTo('body')
 Register or retrieve a global component. For more details see Component System.
 
 ### Zect.namespace(namespace)
-Change directive and template-element prefix with custom namespace.
+Change directive and template-element prefix with custom namespace. Such as:
+
+```js
+Zect.namespace('ng')
+```
+```html
+<ng-if is="{show}">
+<div ng-attr="{highlight: hl}"></div>
+</ng-if>
+```
 
 ### Zect.directive(id, [definition])
 Register or retrieve a global custom directive.For more detail see [Custom Directive](https://github.com/switer/Zect#custom-directive)

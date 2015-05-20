@@ -25,7 +25,7 @@ profile.$appendTo('body')
 ```
 
 ### Zect.component(id, [definition])
-Register or retrieve a global component. For more details see Component System.
+Register or retrieve a global component. For more details see [Reusable Component](https://github.com/switer/Zect#reusable-component).
 
 ### Zect.namespace(namespace)
 Change directive and template-element prefix with custom namespace. Such as:

@@ -47,14 +47,14 @@ Define componens that only be used in current viewMode. About `component` for mo
 ### created
 - Type: `Function`
 
-Called synchronously after the instance is created. At this stage, the instance has finished processing the options which means the following have been set up: data observation, computed properties, methods, watch/event callbacks. However, DOM compilation has not been started, and the $el property will not be available yet.
+For more detail see [Lifecyle Methods/created](https://github.com/switer/Zect/wiki/Lifecyle-Methods#created)
 
 ### ready
 - Type: `Function`
 
-Called after both `$data` and `$el` is ready.
+For more detail see [Lifecyle Methods/ready](https://github.com/switer/Zect/wiki/Lifecyle-Methods#ready)
 
 ### destroy
 - Type: `Function`
 
-Called before the viewModel instance be destroyed.
+For more detail see [Lifecyle Methods/destroy](https://github.com/switer/Zect/wiki/Lifecyle-Methods#destroy)

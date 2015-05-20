@@ -10,13 +10,14 @@ Where insert sub-elements into parent DOM Tree or remove.
 ```
 
 ### repeat
+Repeat a template element based on an `Array` on the viewModel.
 
 **Example**
 ```html
 <ul>
-    <z-repeat="users">
+    <z-repeat items="{users}">
         <li>
-	    {{name}} {{email}}
+            {{name}} {{email}}
         </li>
     </z-repeat>
 </ul>

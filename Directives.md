@@ -38,7 +38,7 @@ Attaches an event listener to the element.
 
 ### z-model
 
-> This directive can only be used on <input>, <select> or <textarea> elements.
+> This directive can only be used on \<input\>, \<select\> or \<textarea\> elements.
 
 Create a two-way binding on a form input element. Data is synced on every input event by default. 
 

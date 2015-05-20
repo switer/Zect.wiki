@@ -23,5 +23,9 @@ Repeat a template element based on an `Array` on the viewModel.
 </ul>
 ```
 ### template
+
 ### {expression}
+Binding data to text-content at that position. The text result of the express will be escaped.
+
 ### {- expression}
+Binding data to html-content at that position. Th result of the express will `not` be escaped and render to actual element.

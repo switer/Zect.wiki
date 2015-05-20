@@ -18,7 +18,7 @@ Set the element’s display to `none` or its original value, depending on the tr
 
 Updates the element’s `innerHTML`.
 
-> Using v-html with user-supplied data can be dangerous. It is suggested that you only use v-html when you are absolutely sure about the security of the data source, or pipe it through a custom filter that sanitizes untrusted HTML.
+> **Notice:** Using v-html with user-supplied data can be dangerous. It is suggested that you only use v-html when you are absolutely sure about the security of the data source, or pipe it through a custom filter that sanitizes untrusted HTML.
 
 ### z-class
 

@@ -31,4 +31,4 @@ Register or retrieve a global component. For more details see Component System.
 Change directive and template-element prefix with custom namespace.
 
 ### Zect.directive(id, [definition])
-Register or retrieve a global custom directive.
+Register or retrieve a global custom directive.For more detail see [Custom Directive](https://github.com/switer/Zect#custom-directive)

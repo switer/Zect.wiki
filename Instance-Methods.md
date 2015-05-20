@@ -21,7 +21,7 @@ Unlisten changes of the viewModel instance with specified callback function.
 
 Compile sub-template of current viewModel.
 
-### $component
+### $component(id)
 Get compoent constructor in the scope of current viewModel.
 
 ### $destroy

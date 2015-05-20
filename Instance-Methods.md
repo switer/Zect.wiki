@@ -6,7 +6,7 @@ Get a data value with specified keypath.
 
 ### $watch([keypath], callback)
 
-- keypath `String` `optional` 
+- keypath `String` `Optional` 
 - callback(nextValue, preValue) `Function`
 
 Listen change of the viewModel instance, if keypath is given it will invoke when change with the same keypath.
@@ -14,7 +14,11 @@ Listen change of the viewModel instance, if keypath is given it will invoke when
 ### $unwatch(callback)
 Unlisten changes of the viewModel instance with specified callback function.
 
-### $compile
+### $compile(el, [scope])
+
+- el `Element`
+- scope `Object` `Optional`
+
 Compile sub-template of current viewModel.
 
 ### $component

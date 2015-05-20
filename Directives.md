@@ -28,6 +28,14 @@ Updates the element’s given attribute (indicated by the argument).
 
 Attaches an event listener to the element. 
 
+```html
+<div z-on="{
+    click    : onClick;
+    mousedown: onMouseDown;
+}">
+<div>
+```
+
 ### z-model
 
 > This directive can only be used on <input>, <select> or <textarea> elements.

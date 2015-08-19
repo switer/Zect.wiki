@@ -29,7 +29,7 @@ Repeat a template element based on an `Array` on the viewModel.
 <!-- HTML template-->
 <z-template title="{title}" class="my-component">
 {title}
-</template>
+</z-template>
 
 <!-- use -->
 <my-component z-data="{title: 'hello'}" class="comp"></my-component>
@@ -39,7 +39,6 @@ Render result:
 <my-component title="hello" class="comp my-component">
 hello
 </my-component>
-</template>
 ```
 
 ### {expression}

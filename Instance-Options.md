@@ -20,6 +20,31 @@ vm.$data.a === 1 // -> true
 
 Merge properties and function from given object to current viewModel's options.
 
+### replace
+This option is uesed to reduce one level document structure. if attribute value equal "true",
+will replace component's element with it's main child element.
+
+Component template:
+```html
+<header class="internal-header" data-title="header">
+    <h1>Header</h1>
+</header>
+```
+
+Usage:
+```html
+<div z-component="my-component" z-replace="true" class="external-header"></div>
+```
+
+Render result:
+```html
+<div id="app">
+    <header class="internal-header external-header" data-title="header">
+        <h1>Header</h1>
+    </header>
+</div>
+```
+
 ### methods
 - Type: `Object`
 

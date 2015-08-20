@@ -21,6 +21,8 @@ vm.$data.a === 1 // -> true
 Merge properties and function from given object to current viewModel's options.
 
 ### replace
+- Type: `Boolean`
+
 This option is uesed to reduce one level document structure. if attribute value equal "true",
 will replace component's element with it's main child element.
 

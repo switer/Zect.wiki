@@ -23,8 +23,8 @@ Merge properties and function from given object to current viewModel's options.
 ### replace
 - Type: `Boolean`
 
-This option is uesed to reduce one level document structure. if option value is truly",
-will replace component's element with it's main child element.
+This option is uesed to reduce one level document structure. if option value is truly,
+replace component's element with it's main child element.
 
 Component template:
 ```html

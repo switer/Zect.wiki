@@ -65,3 +65,12 @@ Compile this element as a child ViewModel with a registered component constructo
 <div z-component="c-header"></div>
 ```
 
+### z-static
+`static` is a performance optimize direcitve, compiler will skip the element (and it's childNodes) if marked as static .
+
+```html
+<div z-static>
+    <span>{this element and it's parent node will be skipped when compile.}<span>
+</div>
+```
+
